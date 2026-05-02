@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#FAF7F2"/>
+  <!-- Left accent bar -->
+  <rect width="8" height="630" fill="#2D4A38"/>
+  <!-- Bottom accent -->
+  <rect y="580" width="1200" height="50" fill="#1C2B22"/>
+
+  <!-- Cedar tree icon -->
+  <g transform="translate(80, 120)">
+    <rect width="80" height="80" rx="20" fill="#2D4A38"/>
+    <path d="M40 8 C40 8 20 24 20 46 C20 57 29 64 40 64 C51 64 60 57 60 46 C60 24 40 8 40 8Z"
+          fill="#8AB89A"/>
+    <path d="M40 64 L40 74" stroke="#8AB89A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brand name -->
+  <text x="180" y="175" font-family="Georgia, serif" font-size="52" font-weight="600" fill="#1C2B22">CedarForm</text>
+
+  <!-- Divider line -->
+  <rect x="80" y="220" width="900" height="2" fill="#DCF0E4"/>
+
+  <!-- Headline -->
+  <text x="80" y="295" font-family="Georgia, serif" font-size="44" font-weight="600" fill="#1C2B22">Embeddable preneed planning forms</text>
+  <text x="80" y="355" font-family="Georgia, serif" font-size="44" font-weight="600" fill="#1C2B22">for funeral home websites.</text>
+
+  <!-- Sub-headline -->
+  <text x="80" y="415" font-family="Arial, sans-serif" font-size="22" fill="#3A5F48">Two lines of code. Six gentle questions. Structured leads to your counselor.</text>
+
+  <!-- Feature pills -->
+  <g transform="translate(80, 460)">
+    <!-- Pill 1 -->
+    <rect width="220" height="44" rx="22" fill="#2D4A38"/>
+    <text x="110" y="28" font-family="Arial, sans-serif" font-size="16" fill="#fff" text-anchor="middle">Works on any website</text>
+  </g>
+  <g transform="translate(316, 460)">
+    <rect width="220" height="44" rx="22" fill="#F0F8F3" stroke="#B4D4BF" stroke-width="1.5"/>
+    <text x="110" y="28" font-family="Arial, sans-serif" font-size="16" fill="#2D4A38" text-anchor="middle">No database needed</text>
+  </g>
+  <g transform="translate(552, 460)">
+    <rect width="220" height="44" rx="22" fill="#F0F8F3" stroke="#B4D4BF" stroke-width="1.5"/>
+    <text x="110" y="28" font-family="Arial, sans-serif" font-size="16" fill="#2D4A38" text-anchor="middle">Instant lead emails</text>
+  </g>
+
+  <!-- Right side illustration: mock email card -->
+  <rect x="820" y="80" width="320" height="420" rx="16" fill="#fff" stroke="#DCF0E4" stroke-width="2"/>
+  <rect x="820" y="80" width="320" height="56" rx="16" fill="#2D4A38"/>
+  <rect x="820" y="112" width="320" height="24" fill="#2D4A38"/>
+  <text x="980" y="115" font-family="Georgia, serif" font-size="14" fill="#fff" text-anchor="middle" font-weight="600">New Preneed Inquiry</text>
+  <text x="836" y="165" font-family="Arial, sans-serif" font-size="13" fill="#1C2B22" font-weight="600">Margaret L.</text>
+  <rect x="836" y="178" width="280" height="1" fill="#DCF0E4"/>
+
+  <text x="836" y="200" font-family="Arial, sans-serif" font-size="11" fill="#2D4A38" font-weight="600">PLANNING FOR</text>
+  <text x="836" y="218" font-family="Arial, sans-serif" font-size="12" fill="#2C2926">Myself</text>
+
+  <text x="836" y="240" font-family="Arial, sans-serif" font-size="11" fill="#2D4A38" font-weight="600">SERVICE</text>
+  <text x="836" y="258" font-family="Arial, sans-serif" font-size="12" fill="#2C2926">Traditional burial</text>
+
+  <text x="836" y="280" font-family="Arial, sans-serif" font-size="11" fill="#2D4A38" font-weight="600">TIMELINE</text>
+  <text x="836" y="298" font-family="Arial, sans-serif" font-size="12" fill="#2C2926">Within the next year</text>
+
+  <text x="836" y="320" font-family="Arial, sans-serif" font-size="11" fill="#2D4A38" font-weight="600">PHONE</text>
+  <text x="836" y="338" font-family="Arial, sans-serif" font-size="12" fill="#2C2926">(954) 555-0182</text>
+
+  <rect x="836" y="358" width="280" height="1" fill="#DCF0E4"/>
+  <rect x="836" y="375" width="280" height="48" rx="8" fill="#F0F8F3"/>
+  <text x="976" y="396" font-family="Arial, sans-serif" font-size="11" fill="#2D4A38" text-anchor="middle" font-weight="600">Ready for a warm follow-up call</text>
+  <text x="976" y="412" font-family="Arial, sans-serif" font-size="11" fill="#4A7A5A" text-anchor="middle">Delivered by CedarForm</text>
+
+  <!-- Bottom footer -->
+  <text x="600" y="611" font-family="Arial, sans-serif" font-size="16" fill="#8AB89A" text-anchor="middle">Built by automationbyJT · cedarform.vercel.app</text>
+</svg>

@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --cedar-900: #1C2B22;
+  --cedar-800: #243629;
+  --cedar-700: #2D4A38;
+  --cedar-600: #3A5F48;
+  --cedar-500: #4A7A5A;
+  --cedar-400: #6A9E7A;
+  --cedar-300: #8AB89A;
+  --cedar-200: #B4D4BF;
+  --cedar-100: #DCF0E4;
+  --cedar-50: #F0F8F3;
+  --cedar-gold: #B08D5B;
+  --cedar-gold-light: #CEAD7A;
+  --cedar-cream: #FAF7F2;
+  --cedar-warm: #F5F0E8;
+  --cedar-slate: #2C2926;
+  --cedar-muted: #6B7280;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cedar-cream);
+  color: var(--cedar-slate);
+}
